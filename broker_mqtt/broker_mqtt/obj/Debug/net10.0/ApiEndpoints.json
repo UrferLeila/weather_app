@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "broker_mqtt.Controllers.MeteoController",
+    "Method": "GetSensorHistory",
+    "RelativePath": "api/Meteo/{sensorName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sensorName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

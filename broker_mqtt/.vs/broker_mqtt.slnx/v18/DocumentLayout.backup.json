@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LEU\\tpi blanc\\broker_mqtt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|c:\\leu\\tpi blanc\\broker_mqtt\\broker_mqtt\\weatherdataprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|solutionrelative:broker_mqtt\\weatherdataprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|c:\\leu\\tpi blanc\\broker_mqtt\\broker_mqtt\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|solutionrelative:broker_mqtt\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|c:\\leu\\tpi blanc\\broker_mqtt\\broker_mqtt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|solutionrelative:broker_mqtt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|c:\\leu\\tpi blanc\\broker_mqtt\\broker_mqtt\\broker_mqtt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{85421E11-C149-C2C0-EF92-ED4852B2072F}|broker_mqtt\\broker_mqtt.csproj|solutionrelative:broker_mqtt\\broker_mqtt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherController.cs",
+              "DocumentMoniker": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\WeatherController.cs",
+              "RelativeDocumentMoniker": "broker_mqtt\\WeatherController.cs",
+              "ToolTip": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\WeatherController.cs",
+              "RelativeToolTip": "broker_mqtt\\WeatherController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:42:58.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherDataProcessor.cs",
+              "DocumentMoniker": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\WeatherDataProcessor.cs",
+              "RelativeDocumentMoniker": "broker_mqtt\\WeatherDataProcessor.cs",
+              "ToolTip": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\WeatherDataProcessor.cs",
+              "RelativeToolTip": "broker_mqtt\\WeatherDataProcessor.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:56:43.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "broker_mqtt.csproj",
+              "DocumentMoniker": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\broker_mqtt.csproj",
+              "RelativeDocumentMoniker": "broker_mqtt\\broker_mqtt.csproj",
+              "ToolTip": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\broker_mqtt.csproj",
+              "RelativeToolTip": "broker_mqtt\\broker_mqtt.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T08:59:01.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\Program.cs",
+              "RelativeDocumentMoniker": "broker_mqtt\\Program.cs",
+              "ToolTip": "C:\\LEU\\tpi blanc\\broker_mqtt\\broker_mqtt\\Program.cs",
+              "RelativeToolTip": "broker_mqtt\\Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T07:20:48.663Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
